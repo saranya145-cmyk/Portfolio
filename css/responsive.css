@@ -1,0 +1,55 @@
+@media (max-width:1180px){
+  .burger{display:grid;place-content:center}
+  .menu{display:none;position:absolute;top:100%;right:1rem;flex-direction:column;gap:.2rem;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:.8rem 1.4rem;min-width:220px;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{display:inline-block;padding:.6rem 0}
+}
+@media (max-width:960px){
+  .hero{grid-template-columns:minmax(0,1fr);padding-top:92px}
+  .stage-view{height:56vh;min-height:340px}
+  .about,.journey,.contact,.explorer{grid-template-columns:minmax(0,1fr)}
+  .about-portrait,.journey-head{position:static}
+  .frame{margin:0 auto;max-width:300px}
+  .langs{justify-content:center}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .steps li{display:grid;grid-template-columns:100px 1fr;column-gap:1.2rem;align-items:start}
+  .steps svg{grid-row:span 2}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .c2,.c3{grid-column:span 1}
+  #x-implant{grid-column:span 2}
+  .interns{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 0}
+  .events{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .skills{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:620px){
+  body{font-size:1rem}
+  .nav{gap:.4rem;padding:.6rem .7rem}
+  .brand span{font-size:1.15rem}
+  .logo-mark{width:32px;height:32px}
+  .nav-actions{gap:.3rem}
+  .nav-actions .btn span{display:none}
+  .nav-actions .btn{padding:0;width:40px;justify-content:center}
+  .bento,.degrees,.events,.interns{grid-template-columns:minmax(0,1fr)}
+  #x-implant{grid-column:span 1}
+  .chip{font-size:.74rem;padding:.3rem .65rem}
+  .facts div,.contact dl div{grid-template-columns:minmax(0,1fr);gap:.1rem}
+  .node{width:25%;font-size:.6rem}
+  .hub{width:32%}
+  .g-card{top:auto;bottom:150px;right:.8rem;max-height:40%}
+  .g-toast{bottom:auto;top:76px}
+  .score{flex-direction:column;gap:0;font-size:.85rem}
+  #minimap{width:104px;height:104px}
+  .stick{width:104px;height:104px}
+  .stick i{left:28px;top:28px;width:44px;height:44px}
+  .g-actions{flex-direction:column}
+}
+
+@media (max-width:760px){
+  .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:80px}
+  .hero-copy{display:contents}
+  .hero h1{margin-bottom:.4rem}
+  .hello{order:1}.hero h1{order:2}.job{order:3}.stage{order:4}.tagline{order:5}.lede{order:6}.hero .actions{order:7}.quiet-links{order:8}
+  .stage{margin-bottom:1.4rem}
+  .stage-view{height:42svh;min-height:300px}
+  .rise:nth-child(n){animation-delay:.1s}
+}
